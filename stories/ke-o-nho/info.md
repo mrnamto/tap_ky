@@ -21,5 +21,5 @@ cover: bia.jpg
 arc.1: Xa lạ | 1-11
 arc.2: Xa cách | 12-20
 arc.3: Mập mờ | 21-34
-arc.4: Hiểu lầm | 35-
+arc.4: Hiểu lầm | 35-50
 ---
