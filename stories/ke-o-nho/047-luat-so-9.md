@@ -1,12 +1,48 @@
 # Luật số 9
 
+Cái quạt Senko quay qua quay lại, thổi gió ấm. Mai kéo cái ghế học lại gần giường, ngồi xuống.
+
+Lần trước cô vô đây là đêm ép cung. Đêm đó cô bước qua ngạch cửa không thèm chà chân, đứng giữa phòng bẻ ngón tay đếm từng câu, mắt chỉ để trên mặt ổng. Căn phòng này đêm đó với cô chỉ là cái chỗ ổng đứng.
+
+Bữa nay cô mới thấy nó.
+
+Nóng. Mới chạng vạng mà bốn bức vách còn hầm hập hơi nắng chiều. Tấm nệm cô từng chê cứng. Cái tủ hai cánh, dưới chân tủ cái ba lô nằm xẹp lép, đẩy khuất vô trong. Trên bàn học, con Dell dày cộp nằm gập nắp, cái kính của ổng, cái chai sữa tắm, cái lon nước. Sau cánh cửa, cái áo sơ mi ca-rô móc ngay ngắn trên cái móc.
+
+Cô ngó cái ba lô xẹp một hồi.
+
+Ổng mở mắt. Ngó lên trần, rồi ngó qua cô. Không có kính, hai con mắt nheo nheo.
+
+Cô biết lẽ ra cô nên hỏi cái gì. Hỏi mấy bữa nay đi đâu, hỏi sao về tới nhà là nằm vật, hỏi cái cớ tăng ca. Cô hỏi được hết, cô còn biết đếm ngón tay mà hỏi.
+
+Mà ngó cái mặt xanh lè trên gối, cô hỏi không ra.
+
+@mai "Tiệm anh Huy ráp máy gì mà ráp tới gục luôn vậy?" Cô khoanh tay. "Ráp máy xuất khẩu hả?"
+
+Ổng không trả lời.
+
+@mai "Hay là..." Cô nheo mắt. "Chở con nào đi chơi tới kiệt sức?"
+
+Ổng ngồi bật dậy.
+
+Bật mạnh tới cái giường sắt kêu cót két, rồi cả người ổng lảo đảo, phải chống một tay xuống nệm.
+
+@tung "Hông! Hông có con nào hết!"
+
+@mai "Ê ê, nằm xuống! Mới cạo gió xong mà!"
+
+Ổng không nằm. Ổng ngồi đó, một tay chống nệm, thở dốc, ngó cô. Cái mặt lạnh tanh mấy bữa nay rớt đâu mất, còn lại cái mặt hoảng hồn, y cái mặt bữa đầu tiên bị cô chặn ngoài hành lang.
+
+@tung "Tui hông có chở ai đi chơi hết. Tui..."
+
+Ổng ngừng. Ngó xuống hai bàn tay mình trên mền.
+
 @tung "Tui chạy ship."
 
 @mai "Hả?"
 
 @tung "Shipper." Ổng nói nhỏ. "Giao hàng."
 
-@ha *Ơ, ai đấy Mai? Shipper à?*
+*Ơ, ai đấy Mai? Shipper à?*
 
 Cái giọng the thé đó vụt qua đầu cô, nguyên cái giọng Bắc kéo dài, nguyên cái nhếch môi. Bữa đó ở phòng khách nhà này, ổng đi ngang, áo thun cũ, quần jean chợ huyện. Cô ngồi ngay đó.
 
@@ -78,7 +114,9 @@ Hơi thở trên giường đều dần, chậm dần. Cái đầu dựa thành 
 
 Mai đứng dậy, vặn cái quạt xuống số nhỏ. Cô kéo cái mền lên ngang ngực ổng, kéo cho thẳng.
 
-Rồi cô kéo cái ghế học lại sát mép giường, sát thêm chút nữa, ngồi xuống, chưa ấm chỗ thì cái quạt Senko quay qua phía giường, ổng rụt cổ một cái. Quay đi, quay lại, ổng rụt cái nữa, mắt vẫn nhắm tịt, hai hàng chân mày nhíu lại như đang cự nự với ai trong giấc ngủ. Cô đứng dậy bấm cho cái quạt thôi quay, bẻ đầu nó chĩa vô góc tủ. Ổng nằm yên.
+Rồi cô kéo cái ghế học lại sát mép giường, sát thêm chút nữa, ngồi xuống.
+
+Mai ngồi chưa ấm chỗ thì cái quạt Senko quay qua phía giường, ổng rụt cổ một cái. Quay đi, quay lại, ổng rụt cái nữa, mắt vẫn nhắm tịt, hai hàng chân mày nhíu lại như đang cự nự với ai trong giấc ngủ. Cô đứng dậy bấm cho cái quạt thôi quay, bẻ đầu nó chĩa vô góc tủ. Ổng nằm yên.
 
 Gió thì cô đã đuổi vô góc tủ, chỗ cô ngồi chỉ còn lại cái nóng. Một hồi, lưng áo thun dính bết vô lưng ghế, mồ hôi từ chân tóc còn ướt bò xuống gáy nhột nhột. Cô lấy tay quạt phành phạch trước mặt, quạt chừng mười cái thì bỏ.
 
@@ -154,31 +192,3 @@ Mấy sợi tóc còn ướt của cô rủ xuống, chạm lên gối. Gần h�
 Gần hơn chút nữa. Cái trán chỉ còn cách môi cô một chút xíu.
 
 Cô nhắm mắt lại.
-
-Dưới cầu thang có tiếng dép, thình thịch mà nhanh.
-
-Mai giật ngửa ra sau, lật đật lùi về, ngồi phịch xuống ghế, cái ghế trượt lùi ra một khúc, chân ghế rít trên gạch. Ngay cạnh vai cô, cái mặt tròn với cái miệng thẳng băng ngó ra giữa phòng, chình ình. Cô xích cái ghế dồn sát vô vách, dán lưng che kín tờ giấy. Rồi cô sực nhớ cái áo thun mỏng đang dính mồ hôi, liền khoanh tay, bắt chéo chân, ngó chăm chăm cái quạt đang thổi vô góc tủ, như trong góc tủ đang chiếu phim.
-
-Má bước vô, tay bưng cái khay, trên khay một tô cháo hành bốc khói với một ly nước cam.
-
-@hoa "Nó tỉnh chưa?"
-
-@mai "Dạ... chưa má."
-
-Má đặt cái khay lên bàn học, đẩy cái kính qua một bên cho có chỗ, rồi cúi xuống rờ trán, rờ cổ.
-
-@hoa "Hết hầm hập rồi. Ngủ cho đã đi mậy." Má đứng thẳng lên, ngó cô. "Mà mày ngồi chi dán sát rạt vô vách vậy?"
-
-@mai "Vách... mát má."
-
-@hoa "Mát cái con khỉ. Mặt mày đỏ lựng, mồ hôi mồ kê kìa. Phòng ốc hầm như cái lò bát quái, xuống dưới nằm máy lạnh đi, má ngồi đây cho."
-
-@mai "Thôi, má xuống đi. Chút ổng dậy con đút cháo."
-
-Má ngó cô, cái ngó lâu hơn mọi bữa một nhịp, rồi bật cười.
-
-@hoa "Ủa? Nay ngoan dữ ha. Biết thương anh rồi đó." Má hất cằm về phía tô cháo. "Vậy đợi chừng mười lăm phút cho nó nguội bớt rồi hẵng kêu. Thằng nhỏ đang ngủ ngon, kêu sớm tội."
-
-Má đi ra, tới cửa còn ngoái lại ngó cái giường một cái rồi mới xuống. Tiếng dép xa dần trên cầu thang, lẫn trong đó là tiếng má ngân nga một bài gì đó, lên xuống, lạc nhịp, tới khúc quẹo thì bị tiếng nồi niêu dưới bếp lấp mất.
-
-Mai vẫn ngồi dán lưng vô vách. Trên bàn, tô cháo hành bốc hơi, đứng chen giữa cái kính, chai sữa tắm khổ qua với lon nước ngọt. Cô ngó tô cháo, cái mặt nóng ran, còn mười lăm phút mà chưa biết lát nữa phải kêu ổng dậy bằng cái giọng gì.
