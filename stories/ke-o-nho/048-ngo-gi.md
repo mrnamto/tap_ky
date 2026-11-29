@@ -1,5 +1,33 @@
 # Ngó gì?
 
+Dưới cầu thang có tiếng dép, thình thịch mà nhanh.
+
+Mai giật ngửa ra sau, lật đật lùi về, ngồi phịch xuống ghế, cái ghế trượt lùi ra một khúc, chân ghế rít trên gạch. Ngay cạnh vai cô, cái mặt tròn với cái miệng thẳng băng ngó ra giữa phòng, chình ình. Cô xích cái ghế dồn sát vô vách, dán lưng che kín tờ giấy. Rồi cô sực nhớ cái áo thun mỏng đang dính mồ hôi, liền khoanh tay, bắt chéo chân, ngó chăm chăm cái quạt đang thổi vô góc tủ, như trong góc tủ đang chiếu phim.
+
+Má bước vô, tay bưng cái khay, trên khay một tô cháo hành bốc khói với một ly nước cam.
+
+@hoa "Nó tỉnh chưa?"
+
+@mai "Dạ... chưa má."
+
+Má đặt cái khay lên bàn học, đẩy cái kính qua một bên cho có chỗ, rồi cúi xuống rờ trán, rờ cổ.
+
+@hoa "Hết hầm hập rồi. Ngủ cho đã đi mậy." Má đứng thẳng lên, ngó cô. "Mà mày ngồi chi dán sát rạt vô vách vậy?"
+
+@mai "Vách... mát má."
+
+@hoa "Mát cái con khỉ. Mặt mày đỏ lựng, mồ hôi mồ kê kìa. Phòng ốc hầm như cái lò bát quái, xuống dưới nằm máy lạnh đi, má ngồi đây cho."
+
+@mai "Thôi, má xuống đi. Chút ổng dậy con đút cháo."
+
+Má ngó cô, cái ngó lâu hơn mọi bữa một nhịp, rồi bật cười.
+
+@hoa "Ủa? Nay ngoan dữ ha. Biết thương anh rồi đó." Má hất cằm về phía tô cháo. "Vậy đợi chừng mười lăm phút cho nó nguội bớt rồi hẵng kêu. Thằng nhỏ đang ngủ ngon, kêu sớm tội."
+
+Má đi ra, tới cửa còn ngoái lại ngó cái giường một cái rồi mới xuống. Tiếng dép xa dần trên cầu thang, lẫn trong đó là tiếng má ngân nga một bài gì đó, lên xuống, lạc nhịp, tới khúc quẹo thì bị tiếng nồi niêu dưới bếp lấp mất.
+
+Mai vẫn ngồi dán lưng vô vách. Trên bàn, tô cháo hành bốc hơi, đứng chen giữa cái kính, chai sữa tắm khổ qua với lon nước ngọt. Cô ngó tô cháo, cái mặt nóng ran, còn mười lăm phút mà chưa biết lát nữa phải kêu ổng dậy bằng cái giọng gì.
+
 Mai đứng dậy trước khi cái mặt kịp nguội. Cô với tay rút cái gối dưới đầu ổng ra, nhẹ thôi, cái đầu trượt xuống nệm mà ổng không hay. Cô dựng cái gối sát vô vách, đè lên ngay chỗ tờ giấy, vỗ vỗ cho nó đứng thẳng, ngó lại một cái. Kín.
 
 @mai "Anh Tùng."
