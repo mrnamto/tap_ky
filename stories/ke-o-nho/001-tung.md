@@ -14,31 +14,31 @@ Xấp vé số dí sát mặt Tùng. Nó lắc đầu, lùi lại, lưng chạm 
  
 Má đứng trước mặt nó, phải ngước lên mới thấy mặt con. Hồi nó học lớp sáu, má còn phải cúi xuống mới sửa được cổ áo cho nó. Bây giờ má phải nhón chân. Bàn tay chai đen của má kéo cổ áo sơ mi nó cho ngay, vuốt xuống một cái, ngó nghiêng, rồi lại kéo. Cái cổ áo đã thẳng từ lần đầu.
  
-"Áo cổ bẻ mà để vểnh lên vầy, người ta nói mình dưới quê lên hông biết ăn mặc."
+@sau "Áo cổ bẻ mà để vểnh lên vầy, người ta nói mình dưới quê lên hông biết ăn mặc."
  
-"Thì con dưới quê lên thiệt mà má."
+@tung "Thì con dưới quê lên thiệt mà má."
  
 Má cốc lên trán nó một cái. Cái cốc của má xưa giờ vẫn vậy, giơ lên thì cao mà rớt xuống thì nhẹ hều. Nó vẫn làm bộ xuýt xoa. Mười tám năm nay, chưa lần nào nó quên xuýt xoa.
  
 Rồi má thò tay vào túi áo bà ba, lôi ra một xấp tiền. Toàn tờ mười nghìn, hai chục nghìn, lẫn mấy tờ năm nghìn mềm nhũn như vải. Tờ nào cũng được vuốt phẳng, xếp cùng một chiều, mặt người nào cũng ngửa lên, ngay hàng thẳng lối như học trò đứng chào cờ. Có một tờ rách đôi được dán lại bằng băng keo trong, dán khéo tới nỗi nó phải nhìn kỹ mới thấy vết. Chắc má ngồi vuốt từ tối qua, dưới bóng đèn ngoài hiên, vuốt xong tờ này lại quay qua vuốt lại tờ kia. Xấp tiền còn ấm hơi người, thoang thoảng mùi cá đồng.
  
-Nó rụt tay về. "Con có tiền rồi má."
+@tung Nó rụt tay về. "Con có tiền rồi má."
  
-"Có bao nhiêu?"
+@sau "Có bao nhiêu?"
  
 Nó mở miệng, rồi ngậm lại. Tiền cài Win dạo nguyên mùa hè của nó, đếm tới đếm lui mấy lần cũng không chịu dày thêm được tờ nào. Má không chờ nó trả lời. Má nắm cổ tay nó, đặt xấp tiền vào lòng bàn tay, gập từng ngón tay nó lại, rồi úp bàn tay mình lên ngoài, đè xuống như sợ nó bung ra.
  
-"Lên trển ráng học nghen con." Má vẫn chưa buông tay nó. "Dì Hoa bả tốt, nhận cho con ở nhờ là phước đức lắm."
+@sau "Lên trển ráng học nghen con." Má vẫn chưa buông tay nó. "Dì Hoa bả tốt, nhận cho con ở nhờ là phước đức lắm."
  
 "Còn ai Sài Gòn hông? Lên lẹ, lên lẹ, xe hổng chờ ai à!" Thằng lơ hét qua đầu mấy người đang đứng. Má nói nhanh hơn, và giọng nhỏ xuống, nghe như sợ người đứng gần nghe được.
  
-"Nhà người ta giàu, mình nghèo. Ăn ở phải ý tứ, đừng để người ta phiền. Nghe chưa?"
+@sau "Nhà người ta giàu, mình nghèo. Ăn ở phải ý tứ, đừng để người ta phiền. Nghe chưa?"
  
 Nó gật. Nó định nói con biết rồi, má đừng lo, tối nhớ chườm lưng, nhưng mấy chữ đó cứ kẹt lại đâu đó dưới cổ, không chịu lên. Chỉ một tiếng "dạ" khàn khàn lọt ra được, nghe lạ hoắc như giọng của ai khác.
  
 Từ chỗ nó đứng nhìn xuống, dưới vành nón lá, mái tóc má lòi ra mấy sợi bạc. Bạc trắng, nhiều hơn trong trí nhớ của nó.
  
-*Hồi nào mà nhiều dữ vậy.*
+@tung *Hồi nào mà nhiều dữ vậy.*
  
 "Ê, chú em áo trắng! Lẹ cái chân dùm cái coi! Sài Gòn chớ có phải đi Mỹ đâu mà bịn rịn dữ vậy!"
  
@@ -62,7 +62,7 @@ Cái điện thoại trong túi quần rung lên một tiếng. Nó móc ra. Mà
  
 Tùng cười khì trong cổ họng, sợ làm thức bà già đang ngủ gật ghế bên.
  
-*Chưa đi tới nơi đã đòi bao. Cái thằng.*
+@tung *Chưa đi tới nơi đã đòi bao. Cái thằng.*
  
 Nó gõ "Ừ", bấm gửi, rồi cầm cái điện thoại trong tay một hồi lâu. Ông nọ bà kia. Mấy chữ đó nghe xa lắc, như chuyện của người nào khác. Ngoài cửa sổ, một người đàn bà đội nón lá đang lom khom dưới ruộng. Cái hiện ra trong đầu nó là cái lưng má khom xuống mỗi lần bưng rổ cá từ dưới xuồng lên, và tờ toa của ông bác sĩ huyện ghi ba chữ "gai cột sống", má xếp làm tư nhét dưới đáy hộp giấy tờ từ hồi Tết tới giờ. Toa vẫn còn đó. Thuốc thì chưa mua viên nào.
  
@@ -82,13 +82,13 @@ Mấy bàn tay chìa ra, có bàn tay nắm luôn quai ba lô của nó. Tùng g
  
 Một ông chú da sạm như gốc đước, khoác cái áo chống nắng bạc màu, lách lên trước mấy người kia. "Đi đâu con?"
  
-"Dạ... Quận 3."
+@tung "Dạ... Quận 3."
  
 "Quận 3 hả." Ông chú tặc lưỡi, như vừa nghe tên một xứ nào tận bên Campuchia. "Một trăm hai. Mở hàng nghen con."
  
 Một trăm hai chục nghìn. Má phải bán bao nhiêu mớ rau muống mới ra một trăm hai? Bàn tay nó tự đè lên cái ngăn trong ba lô.
  
-"Dạ thôi, con... con ra đón xe buýt." Nó nói, rồi quay đi thật.
+@tung "Dạ thôi, con... con ra đón xe buýt." Nó nói, rồi quay đi thật.
  
 Ông chú bước theo hai bước. "Xe buýt gì giờ này con. Đợi muốn mốc meo, rồi còn đổi tuyến, ba lô bự vầy chen sao nổi." Ông phẩy tay về phía cái nắng ngoài cổng bến. "Quận 3 xa lắm à nghen, đường thì kẹt, nắng thì cỡ này..." Ông ngó nó từ đầu tới chân, ngó cái ba lô, ngó cái áo sơ mi cổ bẻ. "Sinh viên mới lên hả?"
  
@@ -98,7 +98,7 @@ Một trăm hai chục nghìn. Má phải bán bao nhiêu mớ rau muống mới
  
 Tùng khựng lại. Bớt được bốn chục. Nó gãi đầu.
  
-"Dạ... con cảm ơn chú."
+@tung "Dạ... con cảm ơn chú."
  
 Chiếc Wave của ông chú tróc sơn gần hết, yên vá băng keo đen, đạp tới lần thứ ba mới chịu nổ. Tùng lóng ngóng trèo lên, ba lô đeo trước bụng, ngồi thu lu sát đuôi xe, một tay bám chặt baga. Xe lao ra đường lớn. Tiếng còi từ bốn phía ập tới, tiếng này chưa dứt tiếng kia đã chen vô: xe buýt, xe tải, xe máy, chiếc nào cũng như đang cãi lộn với chiếc nào. Mỗi lần ông chú lạng qua đầu một chiếc xe tải là Tùng nín thở, bàn tay trên baga siết tới trắng khớp.
  
@@ -110,7 +110,7 @@ Xe quẹo vô một con hẻm nhỏ rồi thắng cái kít.
  
 Tùng leo xuống, hai chân còn hơi run. Nó mở cái ngăn trong ba lô, lúc này mới lôi xấp tiền ra đếm. Mười, hai mươi, ba mươi, rồi mấy tờ năm nghìn mềm nhũn. Nó rút ra tám chục, đưa ông chú. Xấp tiền còn lại gập vô vẫn chưa kín lòng bàn tay.
  
-*Mới đó mà bay hơi một nửa.*
+@tung *Mới đó mà bay hơi một nửa.*
  
 Ông chú chộp lấy mấy tờ tiền, nhét vội vô túi áo, rồ ga quay đầu. Chiếc Wave khạc ra một luồng khói xanh rồi mất hút ngoài đầu hẻm. Tùng đứng lại một mình với cái ba lô ôm trước bụng.
  
