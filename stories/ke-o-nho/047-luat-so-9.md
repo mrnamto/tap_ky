@@ -1,6 +1,88 @@
 # Luật số 9
 
-Mai ngồi chưa ấm chỗ thì cái quạt Senko quay qua phía giường, ổng rụt cổ một cái. Quay đi, quay lại, ổng rụt cái nữa, mắt vẫn nhắm tịt, hai hàng chân mày nhíu lại như đang cự nự với ai trong giấc ngủ. Cô đứng dậy bấm cho cái quạt thôi quay, bẻ đầu nó chĩa vô góc tủ. Ổng nằm yên.
+@tung "Tui hông có chở ai đi chơi hết. Tui..."
+
+Ổng ngừng. Ngó xuống hai bàn tay mình trên mền.
+
+@tung "Tui chạy ship."
+
+@mai "Hả?"
+
+@tung "Shipper." Ổng nói nhỏ. "Giao hàng."
+
+@ha *Ơ, ai đấy Mai? Shipper à?*
+
+Cái giọng the thé đó vụt qua đầu cô, nguyên cái giọng Bắc kéo dài, nguyên cái nhếch môi. Bữa đó ở phòng khách nhà này, ổng đi ngang, áo thun cũ, quần jean chợ huyện. Cô ngồi ngay đó.
+
+Ổng ngẩng lên, thấy cái mặt cô, rồi cười. Cái cười méo xệch.
+
+@tung "Thì... bạn Mai nói trúng mà."
+
+Mai mở miệng, rồi ngậm lại.
+
+@tung "Ngoài giờ ở tiệm. Trưa với tối, tui đăng ký chạy bằng chiếc Dream." Ổng nói chậm, như mỗi chữ phải đi lên một bậc thang. "Cuối năm người ta đặt đồ ăn, đặt hàng quá trời. Đơn nhiều. Mấy bữa nay tui ráng chạy. Bữa nay lễ, tiệm nghỉ, chạy từ sáng."
+
+@mai "Từ sáng? Từ sáu giờ sáng tới giờ?"
+
+Ổng gật.
+
+@mai "Rồi có ăn cái gì hông?"
+
+Ổng không gật nữa.
+
+Mai ngồi im. Cô nhớ lại cái câu ổng nói dưới nhà hồi sáng, cô đứng ở khúc quẹo nghe rõ từng chữ. Anh Huy nhắn. Ngày lễ trả lương gấp ba.
+
+Cô còn tưởng ổng bịa cớ để khỏi ngồi ăn chung với cô.
+
+@mai "Mà anh làm chi dữ vậy? Ba má tui có để anh thiếu cái gì đâu?"
+
+@tung "Hông có thiếu." Ổng lắc đầu, chậm. "Dì dượng tốt với tui lắm. Tui biết mà."
+
+Ổng ngó ra cái cửa sổ đóng kín.
+
+@tung "Tại nhà má tui. Mấy trận mưa cuối mùa hồi tháng Mười một, cái mái dột hết trơn. Má nói dột chút xíu, lấy cái thau hứng. Mà tui hỏi thằng Hùng, nó nói cái mái tơi tả rồi, cái vách sau hè mục, má lấy tấm bạt nilon che đỡ." Ổng ngừng một hơi. "Tui muốn gởi tiền về cho má sửa cái mái trước Tết. Rồi mua cho má bộ đồ mới. Ít bánh mứt."
+
+Ổng ngó xuống hai bàn tay.
+
+@tung "Năm nào Tết má tui cũng mặc bộ đồ cũ. Bánh mứt mua một bịch nhỏ, để trên bàn thờ ba tui, tới mùng Ba còn nguyên."
+
+@mai "Thì... thì anh nói ba má tui..."
+
+@tung "Hông được." Lần này ổng nói liền, không ngừng. "Tui là con trai. Má tui là má tui. Tui đâu có lẽ ngửa tay xin dì dượng lo cho chuyện nhà tui được."
+
+Nói xong câu đó, ổng ngả người ra, dựa đầu vô thành giường sắt, nhắm mắt lại. Cái mặt xanh xao mà dãn ra, như người vừa đặt xuống được một cái gì nặng lắm, vác lâu lắm.
+
+Mai ngồi im.
+
+Hồi sáng cô giận ổng vì một con tôm.
+
+Con tôm bóc vỏ sẵn, rút cả chỉ lưng, giờ nằm trong cái hộp nhựa dưới ngăn đá. Cô tính gắp cho ổng, rồi giận, rồi tính ăn hết cho ổng biết, rồi ngồi bóc xong lại không ăn nổi. Cả buổi sáng, cả buổi trưa, cô giận ngược giận xuôi, đi quán cà phê kể chuyện cho người ta nghe như kể phim. Trong khi cái người cô giận chạy ngoài đường từ sáu giờ sáng, không có miếng cơm, để kiếm tiền lợp lại cái mái nhà.
+
+Cô ngó xuống hai bàn tay mình, đặt trên đầu gối. Trắng. Sạch.
+
+Rồi cô ngó qua hai bàn tay của ổng, buông trên mền.
+
+Đốt tay chai sần. Da quanh móng nứt từng đường. Trên mu bàn tay phải có một vết xước mới, dài, rướm máu khô, chắc vướng vô cái gì trên đường. Ngón cái tay trái quấn một vòng băng keo cá nhân đã đen nhẻm.
+
+Cô chưa thấy vết xước đó bao giờ. Mấy bữa nay cô có ngó ổng đâu mà thấy.
+
+Mai hắng giọng, ráng cho nó ra bình thường.
+
+@mai "Vậy... mấy bữa nay anh tránh mặt tui," cô nói, mắt ngó cái quạt, "là tại chạy đơn hả?"
+
+Ổng không mở mắt. Cái quạt quay qua, quay lại. Dưới bếp, tiếng dao của má băm hành lóc cóc.
+
+@tung "...Cũng có một phần."
+
+Mai không hỏi phần còn lại.
+
+Cô ngồi đó, nghe cái chữ "một phần" nằm lại trong căn phòng nóng hầm hập. Cô không hỏi. Cô sợ ổng trả lời.
+
+Hơi thở trên giường đều dần, chậm dần. Cái đầu dựa thành giường nghiêng nghiêng rồi trượt xuống gối. Hai hàng chân mày vẫn còn nhíu lại, như trong giấc ngủ ổng còn đang chạy một cái đơn nào đó chưa giao kịp.
+
+Mai đứng dậy, vặn cái quạt xuống số nhỏ. Cô kéo cái mền lên ngang ngực ổng, kéo cho thẳng.
+
+Rồi cô kéo cái ghế học lại sát mép giường, sát thêm chút nữa, ngồi xuống, chưa ấm chỗ thì cái quạt Senko quay qua phía giường, ổng rụt cổ một cái. Quay đi, quay lại, ổng rụt cái nữa, mắt vẫn nhắm tịt, hai hàng chân mày nhíu lại như đang cự nự với ai trong giấc ngủ. Cô đứng dậy bấm cho cái quạt thôi quay, bẻ đầu nó chĩa vô góc tủ. Ổng nằm yên.
 
 Gió thì cô đã đuổi vô góc tủ, chỗ cô ngồi chỉ còn lại cái nóng. Một hồi, lưng áo thun dính bết vô lưng ghế, mồ hôi từ chân tóc còn ướt bò xuống gáy nhột nhột. Cô lấy tay quạt phành phạch trước mặt, quạt chừng mười cái thì bỏ.
 
