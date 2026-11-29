@@ -187,6 +187,8 @@ Cô liếc ra cửa. Cánh cửa gỗ mở hé, ngoài hành lang tối om, dư�
 
 Cô cúi xuống, nhắm ngay cái trán đó.
 
+Dưới cầu thang có tiếng dép, thình thịch mà nhanh.
+
 Mấy sợi tóc còn ướt của cô rủ xuống, chạm lên gối. Gần hơn. Hơi thở ổng phả lên cằm cô, đều đều, ấm. Cũng cái hơi thở này, tối đó, phả trên mặt cô, chỉ thiếu mùi bia. Bữa nay thay vô là mùi dầu gió, cay xè.
 
 Gần hơn chút nữa. Cái trán chỉ còn cách môi cô một chút xíu.
