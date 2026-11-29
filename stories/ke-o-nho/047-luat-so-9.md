@@ -1,9 +1,5 @@
 # Luật số 9
 
-@tung "Tui hông có chở ai đi chơi hết. Tui..."
-
-Ổng ngừng. Ngó xuống hai bàn tay mình trên mền.
-
 @tung "Tui chạy ship."
 
 @mai "Hả?"
