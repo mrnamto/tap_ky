@@ -8,8 +8,8 @@ font: serif
 size: 19
 align: justify
 dropcap: true
-dialog: "#3f3f46"
-thought: "#3f3f46"
+dialog: "#1e40af"
+thought: "#1e40af"
 char.du: "#7f1d1d"
 cover: bia.jpg
 ---
