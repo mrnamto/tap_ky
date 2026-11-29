@@ -1,7 +1,5 @@
 # Ngó gì?
 
-Dưới cầu thang có tiếng dép, thình thịch mà nhanh.
-
 Mai giật ngửa ra sau, lật đật lùi về, ngồi phịch xuống ghế, cái ghế trượt lùi ra một khúc, chân ghế rít trên gạch. Ngay cạnh vai cô, cái mặt tròn với cái miệng thẳng băng ngó ra giữa phòng, chình ình. Cô xích cái ghế dồn sát vô vách, dán lưng che kín tờ giấy. Rồi cô sực nhớ cái áo thun mỏng đang dính mồ hôi, liền khoanh tay, bắt chéo chân, ngó chăm chăm cái quạt đang thổi vô góc tủ, như trong góc tủ đang chiếu phim.
 
 Má bước vô, tay bưng cái khay, trên khay một tô cháo hành bốc khói với một ly nước cam.
