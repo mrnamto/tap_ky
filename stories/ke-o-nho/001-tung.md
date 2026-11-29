@@ -6,9 +6,9 @@ Mùi dầu máy khét lẹt xộc vào mũi Tùng, lẫn mùi mồ hôi người
  
 "Sài Gòn, Sài Gòn đây! Đi liền, đi liền!" Thằng lơ đập tay vào hông xe chan chát. "Còn hai ghế chót nè bà con ơi, chậm chân là đứng nghen!"
  
-Chị bán bánh mì đội rổ len ngang qua, rao át cả tiếng lơ.
- 
-"Mua giùm chú một tờ đi con, chiều xổ nè."
+Chị bán bánh mì đội rổ len ngang qua, rao át cả tiếng lơ. 
+
+Một chú vé số tiến sát nó. "Mua giùm chú một tờ đi con, chiều xổ nè."
  
 Xấp vé số dí sát mặt Tùng. Nó lắc đầu, lùi lại, lưng chạm vào hông chiếc xe đò còn nóng rực.
  
