@@ -55,3 +55,7 @@ function views(site, path) { // số lượt đọc của một đường dẫn 
   if (!site || !site.goatcounter || !site.showViews || window.__go) return Promise.reject();
   return fetch('https://' + site.goatcounter + '.goatcounter.com/counter/' + encodeURIComponent(path) + '.json').then(r => r.json()).then(j => j.count);
 }
+function viewsCached(site, path) { // nhớ kết quả 10 phút để không gọi lại liên tục
+  const k = 'v:' + path, c = store.get(k, null); if (c && Date.now() - c.t < 6e5) return Promise.resolve(c.n);
+  return views(site, path).then(n => { store.set(k, { n, t: Date.now() }); return n; });
+}
