@@ -23,6 +23,16 @@ Trong info.md: `arc.1: Khởi đầu | 1-10`, `arc.2: Biến cố | 11-25`, `arc
 ## Khi cập nhật tính năng mới
 Màu thoại, màu nhân vật, ảnh, arc đều nằm trong thư mục `web/` và `scripts/build.js`. Chỉ đổi `stories/` thì chưa đủ: phải thay `web/` và `scripts/build.js` bằng bản mới.
 
+## Số chữ
+Tự động: build đếm chữ mỗi chương (mỗi từ cách nhau bởi khoảng trắng, như Word; bỏ tiêu đề, ảnh, dòng ---, thẻ @ten). Hiện ở trang chủ (tổng), trang truyện (tổng, từng arc, từng chương) và đầu mỗi chương kèm thời gian đọc ước tính.
+
+## Đếm lượt đọc (GoatCounter, tùy chọn)
+1. Tạo tài khoản ở goatcounter.com, chọn một mã (ví dụ tapky → tapky.goatcounter.com).
+2. Trong GoatCounter: Settings → bật "Allow adding visitor counts on your website" (nếu muốn hiện số lượt đọc ngay trên web).
+3. Trong site.json ghi `"goatcounter": "tapky"`. Muốn ẩn số lượt đọc trên web nhưng vẫn theo dõi: `"showViews": false`.
+4. Commit. Bảng thống kê (Pages) liệt kê từng chương theo dạng /ten-truyen/001-ten-chuong.
+5. Để không tự đếm lượt đọc của mình, mở một lần trang web với đuôi #toggle-goatcounter trên mỗi thiết bị.
+
 ## Ảnh minh họa
 Bỏ ảnh vào `stories/<truyen>/img/`, trong chương viết một dòng riêng: `![chú thích](img/ten.jpg)`. Chạm ảnh để phóng to. Nên nén ảnh 100–300 KB.
 

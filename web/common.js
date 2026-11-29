@@ -43,3 +43,15 @@ function shell(d, activeGenre, home) { // thanh menu bên trái, dùng chung cho
   $('#mb').onclick = t; $('#ov').onclick = t;
 }
 const arcLabel = a => 'Arc ' + a.id + (a.title ? ' · ' + a.title : '');
+const fmtN = n => (n || 0).toLocaleString('vi-VN'), mins = w => Math.max(1, Math.round(w / 220));
+// Đếm lượt đọc bằng GoatCounter (site.json: "goatcounter": "ma-cua-ban"). Bỏ trống thì không theo dõi gì.
+function track(site, path, title) {
+  const code = site && site.goatcounter; if (!code || window.__go) return;
+  window.goatcounter = { no_onload: true };
+  const s = document.createElement('script'); s.async = true; s.dataset.goatcounter = 'https://' + code + '.goatcounter.com/count'; s.dataset.goatcounterSettings = '{"no_onload":true}';
+  s.src = 'https://gc.zgo.at/count.js'; s.onload = () => { try { window.goatcounter.count({ path, title }); } catch (e) {} }; document.head.appendChild(s);
+}
+function views(site, path) { // số lượt đọc của một đường dẫn (cần bật "Allow adding visitor counts" trong GoatCounter)
+  if (!site || !site.goatcounter || !site.showViews || window.__go) return Promise.reject();
+  return fetch('https://' + site.goatcounter + '.goatcounter.com/counter/' + encodeURIComponent(path) + '.json').then(r => r.json()).then(j => j.count);
+}

@@ -73,3 +73,5 @@ article.dc h1+p:first-letter{float:left;font:700 3.2em/.85 var(--rf,var(--read))
 .arc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.6rem;padding:.55rem .8rem;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,#fff)}
 .arc summary::-webkit-details-marker{display:none}.arc summary:after{content:"▾";font-size:.85em}.arc[open] summary:after{content:"▴"}
 .arc .ar{margin-left:auto;font-weight:500;font-size:.8rem;color:var(--muted)}.arc .chl{padding:.6rem .6rem .2rem}
+.mt{text-transform:none!important;letter-spacing:0!important;font-weight:500!important;color:var(--muted);margin:-.3em 0 1em}
+.rt{display:flex;align-items:center;gap:.6rem;flex:none}.wc{font-size:.75rem;color:var(--muted);font-weight:500}

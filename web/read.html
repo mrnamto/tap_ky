@@ -32,11 +32,13 @@ fetch('index.json').then(r => r.json()).then(async d => {
   const raw = await (await fetch(`stories/${slug}/${encodeURIComponent(chap.file)}`)).text(), p = parseFM(raw); cfm = p.d;
   const body = p.body.replace(/^\s*#\s+.*\n?/, '');
   document.title = chap.title + ' · ' + S.title;
-  $('#art').innerHTML = `<span class="eb">${chap.arc ? esc(arcLabel(S.arcs.find(a => a.id === chap.arc))) + ' · ' : ''}Chương ${chap.n ?? i + 1}</span><h1>${esc(chap.title)}</h1>` + md(body, `stories/${slug}/`);
+  $('#art').innerHTML = `<span class="eb">${chap.arc ? esc(arcLabel(S.arcs.find(a => a.id === chap.arc))) + ' · ' : ''}Chương ${chap.n ?? i + 1}</span><span class="eb mt" id="mt">${chap.words ? fmtN(chap.words) + ' chữ · ~' + mins(chap.words) + ' phút đọc' : ''}</span><h1>${esc(chap.title)}</h1>` + md(body, `stories/${slug}/`);
   const prev = S.chapters[i - 1], next = S.chapters[i + 1], u = c => `read.html?s=${slug}&c=${encodeURIComponent(c.file)}`;
   $('#nav').innerHTML = (prev ? `<a href="${u(prev)}">← Chương trước</a>` : '<span class="off">← Chương trước</span>') +
     (next ? `<a class="nx" href="${u(next)}">Chương sau →</a>` : '<span class="off">Hết rồi</span>');
   const l = store.get('last', {}); l[slug] = chap.file; store.set('last', l); store.set('lastStory', slug);
+  const gp = '/' + slug + '/' + chap.file.replace(/\.\w+$/, ''); track(d.site, gp, S.title + ' · ' + chap.title);
+  setTimeout(() => views(d.site, gp).then(n => { $('#mt').textContent += (chap.words ? ' · ' : '') + n + ' lượt đọc'; }).catch(() => {}), 1500);
   apply(); const y = store.get('y:' + slug + chap.file, 0); if (y) scrollTo(0, y);
 });
 function apply() {

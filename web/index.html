@@ -13,7 +13,8 @@ let DATA, q = '';
 const G = new URLSearchParams(SEARCH).get('g') || '', last = store.get('last', {});
 fetch('index.json').then(r => r.json()).then(d => { DATA = d; document.title = d.site.title; $('#bn').textContent = d.site.title;
   const all = d.stories, ch = all.reduce((n, s) => n + s.chapters.length, 0);
-  $('#bs').textContent = `${all.length} truyện · ${ch} chương` + (d.site.tagline ? ' · ' + d.site.tagline : '');
+  const wd = all.reduce((n, s) => n + (s.words || 0), 0); track(d.site, '/', 'Trang chủ');
+  $('#bs').textContent = `${all.length} truyện · ${ch} chương` + (wd ? ` · ${fmtN(wd)} chữ` : '') + (d.site.tagline ? ' · ' + d.site.tagline : '');
   const gs = [...new Set(all.map(s => s.genre).filter(Boolean))];
   if (gs.length) { $('#gcard').hidden = false;
     $('#tabs').innerHTML = ['Tất cả', ...gs].map((g, i) => `<a href="${i ? './?g=' + encodeURIComponent(g) : './'}" class="${(i ? g : '') === G ? 'on' : ''}">${esc(g)}</a>`).join(''); }
@@ -28,7 +29,7 @@ function draw() {
   $('#grid').innerHTML = list.map(s => {
     const bg = s.cover ? `background-image:url('stories/${s.slug}/${esc(s.cover)}')` : coverStyle(s);
     return `<a class="item" href="story.html?s=${s.slug}"><div class="cover" style="${bg}">${s.cover ? '' : esc(s.title)}${s.status ? `<span class="badge">${esc(s.status)}</span>` : ''}</div><h3>${esc(s.title)}</h3>
-      <small>${s.chapters.length} chương${s.author ? ' · ' + esc(s.author) : ''}</small><small>Cập nhật ${ago(s.updated)}</small></a>`;
+      <small>${s.chapters.length} chương${s.words ? ' · ' + fmtN(s.words) + ' chữ' : ''}</small><small>Cập nhật ${ago(s.updated)}</small></a>`;
   }).join('') || '<div class="empty">Không có truyện nào khớp.</div>';
 }
 </script></body></html>

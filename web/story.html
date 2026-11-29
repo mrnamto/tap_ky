@@ -9,13 +9,13 @@
 <script src="common.js"></script><script>
 const slug = new URLSearchParams(SEARCH).get('s');
 fetch('index.json').then(r => r.json()).then(d => { const s = d.stories.find(x => x.slug === slug); if (!s) return $('#h').textContent = 'Không tìm thấy truyện';
-  document.title = s.title; $('#bt').textContent = s.title; $('#bs').textContent = d.site.title; $('#h').textContent = s.title;
-  $('#meta').textContent = [s.author, s.genre, s.status, s.chapters.length + ' chương'].filter(Boolean).join(' · ');
+  document.title = s.title; track(d.site, '/' + slug, s.title); $('#bt').textContent = s.title; $('#bs').textContent = d.site.title; $('#h').textContent = s.title;
+  $('#meta').textContent = [s.author, s.genre, s.status, s.chapters.length + ' chương', s.words ? fmtN(s.words) + ' chữ' : ''].filter(Boolean).join(' · ');
   $('#d').textContent = s.desc || '';
   $('#cv').setAttribute('style', s.cover ? `background-image:url('stories/${s.slug}/${s.cover}')` : coverStyle(s)); if (!s.cover) $('#cv').textContent = s.title;
   const l = store.get('last', {})[slug], cur = l || (s.chapters[0] && s.chapters[0].file);
   $('#go').href = `read.html?s=${slug}&c=${encodeURIComponent(cur)}`; $('#go').textContent = l ? 'Đọc tiếp' : 'Đọc từ đầu';
-  const row = (c, i) => `<li><a href="read.html?s=${slug}&c=${encodeURIComponent(c.file)}"><span>${esc(c.title)}</span><span class="n">${c.n ?? i + 1}</span></a></li>`;
+  const row = (c, i) => `<li><a href="read.html?s=${slug}&c=${encodeURIComponent(c.file)}"><span>${esc(c.title)}</span><span class="rt"><span class="wc">${c.words ? fmtN(c.words) + ' chữ' : ''}</span><span class="n">${c.n ?? i + 1}</span></span></a></li>`;
   const idx = s.chapters.map((c, i) => [c, i]);
   if (!(s.arcs || []).length) $('#cl').innerHTML = '<ul class="chl">' + idx.map(([c, i]) => row(c, i)).join('') + '</ul>';
   else { const cur = l && s.chapters.find(c => c.file === l);
@@ -23,6 +23,6 @@ fetch('index.json').then(r => r.json()).then(d => { const s = d.stories.find(x =
     const rest = idx.filter(([c]) => !c.arc); if (rest.length) groups.push({ t: 'Chương khác', it: rest, id: '' });
     const open = cur ? cur.arc : groups[0].id;
     $('#cl').innerHTML = groups.map(g => { const a = g.it[0][0].n ?? g.it[0][1] + 1, b = g.it[g.it.length - 1][0].n ?? g.it[g.it.length - 1][1] + 1;
-      return `<details class="arc"${g.id === open ? ' open' : ''}><summary><span>${esc(g.t)}</span><span class="ar">Chương ${a}${b !== a ? '–' + b : ''} · ${g.it.length} chương</span></summary><ul class="chl">${g.it.map(([c, i]) => row(c, i)).join('')}</ul></details>`; }).join(''); }
+      return `<details class="arc"${g.id === open ? ' open' : ''}><summary><span>${esc(g.t)}</span><span class="ar">Chương ${a}${b !== a ? '–' + b : ''} · ${g.it.length} chương · ${fmtN(g.it.reduce((x, [c]) => x + (c.words || 0), 0))} chữ</span></summary><ul class="chl">${g.it.map(([c, i]) => row(c, i)).join('')}</ul></details>`; }).join(''); }
 });
 </script></body></html>
