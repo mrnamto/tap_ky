@@ -17,9 +17,13 @@ char.thanh: "#166534"
 char.sau: "#8b5a2b"
 char.huy: "#0e7490"
 char.ha: "#db2777"
+char.men: "#954535"
 cover: bia.jpg
 arc.1: Xa lạ | 1-11
 arc.2: Xa cách | 12-20
 arc.3: Mập mờ | 21-34
-arc.4: Hiểu lầm | 35-50
+arc.4: Hiểu lầm | 35-51
+arc.5: Quấn quýt | 52-61
+arc.6: Nợ nần | 62-78
+arc.7: Điều tiếng | 79-
 ---
