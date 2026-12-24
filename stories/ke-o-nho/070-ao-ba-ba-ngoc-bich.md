@@ -142,7 +142,7 @@ Má đứng ngoài hiên chờ, không hối.
 
 Đường ra khỏi nhà là một con đường đất nhỏ, hai bên là mương nước, rồi tới mấy vạt ruộng, mấy hàng rào dâm bụt, mấy cái sân phơi lúa. Mai đi trước, má đi sau.
 
-Cái gì cô cũng ngó. Ngó con gà mái dắt bầy gà con băng ngang đường. Ngó mấy cái ghe chở bông Tết đậu dưới mé rạch, bông vạn thọ vàng rực một khúc sông. Ngó cái cầu khỉ bắc qua con mương nhỏ, cây tay vịn bằng tre bóng láng. Gió từ ngoài ruộng thổi vô mát rượi, có mùi rơm, mùi khói đốt lá. Không có tiếng còi xe, không có ai bóp kèn, không có ai chen lấn. Một con chim chìa vôi nhảy nhảy trên bờ ruộng.
+Cái gì cô cũng ngó. Ngó con gà mái dắt bầy gà con băng ngang đường. Ngó mấy cái ghe chở bông Tết đậu dưới mé rạch, bông vạn thọ vàng rực một khúc sông. Ngó cây cầu ván bắc qua con mương nhỏ, bề ngang chừng một thước, cây tay vịn bằng tre bóng láng. Gió từ ngoài ruộng thổi vô mát rượi, có mùi rơm, mùi khói đốt lá. Không có tiếng còi xe, không có ai bóp kèn, không có ai chen lấn. Một con chim chìa vôi nhảy nhảy trên bờ ruộng.
 
 Đầu xóm có cái loa nhà ai đang mở nhạc xuân. Mai đi ngang qua, miệng tự nhiên ngân nga theo, ngân nga mà không nhớ hết lời. Chân cô bước nhún nhún theo nhịp, cái vạt áo lụa xanh đưa qua đưa lại, cái túi vải nhảy lúc lắc bên hông.
 

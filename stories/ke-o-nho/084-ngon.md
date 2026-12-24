@@ -34,7 +34,7 @@ Mai đi sau lưng dì. Túi vải hoa mai đeo bên vai, tóc cột thấp sau g
 
 Nó cúi xuống khều lửa. Mà khóe miệng nó cũng tự nhích lên một chút, nó phải mím lại.
 
-Trên bộ ván, cô Tư Ú cầm con dao nhỏ gọt xong một trái ổi, vỏ xanh rớt từng khoanh xuống cái dĩa, vừa nhai rau ráu vừa kể. Kể chuyện thằng con nhà ông Bảy đi Đài Loan về sắm xe hơi, chuyện con gái bà Tư tạp hóa bên kia lộ có bồ dưới Cần Thơ, chuyện ông bán gà hồi sáng cân thiếu, không biết có ai cần nghe không. Bà Năm nhai trầu, gật gù chỗ có chỗ không. Cô Tư chè rót trà. Rồi cô Tư Ú chĩa mũi dao gọt ổi xuống cái ghế nhựa dưới chân.
+Trên bộ ván, cô Tư Ú cầm con dao nhỏ gọt xong một trái ổi, vỏ xanh rớt từng khoanh xuống cái dĩa, vừa nhai rau ráu vừa kể. Kể chuyện thằng con nhà ông Bảy đi Đài Loan về sắm xe hơi, chuyện con gái bà Tư tạp hóa bên kia lộ có bồ dưới Cần Thơ, chuyện ông bán gà hôm trước cân thiếu, không biết có ai cần nghe không. Bà Năm nhai trầu, gật gù chỗ có chỗ không. Cô Tư chè rót trà. Rồi cô Tư Ú chĩa mũi dao gọt ổi xuống cái ghế nhựa dưới chân.
 
 "Ê Mén! Mày qua đây hoài, hổng bị má mày la hả bây? Bữa trước nghe bả la mày khỏi về luôn mà."
 

@@ -4,7 +4,7 @@ Ra khỏi mấy rặng dừa nước trước nhà dì, Tùng mới thở ra.
 
 Nó đi một khúc mới thấy hai bàn tay trống trơn. Hồi nãy còn ôm bịch bánh phồng to tổ chảng, hai cánh tay có chỗ mà ôm, cái mặt có chỗ mà núp. Giờ bịch bánh nằm lại trên cái ghế đẩu bên hiên nhà dì, hai tay nó thòng xuống hai bên hông, đong đưa theo bước chân, đong đưa mà không biết để đâu cho phải. Nó đút vô túi quần. Rồi rút ra.
 
-Con đường đất nhỏ chạy giữa hai bờ mương, qua mấy vạt ruộng, mấy cái sân phơi lúa trống trơn, một khúc rào dâm bụt đỏ. Tới cái cầu khỉ, nó vịn cây tay vịn tre bóng láng đi qua. Dưới mé rạch, mấy chiếc ghe chở bông vạn thọ vẫn đậu, vàng rực một khúc sông. Khúc này hồi nãy nó đi với nhỏ. Nhỏ đi trước, xách xâu nem đánh đu, ngó cái gì cũng chỉ, nói ríu ra ríu rít. Nó đi sau, ôm bịch bánh phồng, cười tới mỏi miệng. Giờ đi ngược lại một mình, nó đi hoài mà bụi tre đầu xóm còn chưa thấy đâu.
+Con đường đất nhỏ chạy giữa hai bờ mương, qua mấy vạt ruộng, mấy cái sân phơi lúa trống trơn, một khúc rào dâm bụt đỏ. Tới cây cầu ván, nó vịn cây tay vịn tre bóng láng đi qua. Dưới mé rạch, mấy chiếc ghe chở bông vạn thọ vẫn đậu, vàng rực một khúc sông. Khúc này hồi nãy nó đi với nhỏ. Nhỏ đi trước, xách xâu nem đánh đu, ngó cái gì cũng chỉ, nói ríu ra ríu rít. Nó đi sau, ôm bịch bánh phồng, cười tới mỏi miệng. Giờ đi ngược lại một mình, nó đi hoài mà bụi tre đầu xóm còn chưa thấy đâu.
 
 Nắng đầu giờ chiều còn gắt, rọi xuống mặt đường đất sáng lóa. Gió ngoài sông thổi lên, thổi qua mấy gốc rạ, mát mà không đủ mát.
 

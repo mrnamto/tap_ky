@@ -20,7 +20,7 @@ Cuộc thứ sáu đang reo.
 
 @hoa "Mày đâu rồi?"
 
-@mai "Con đang về nè. Gần tới rồi, mới qua cái cầu khỉ."
+@mai "Con đang về nè. Gần tới rồi, mới qua cây cầu ván."
 
 @hoa "Về liền."
 

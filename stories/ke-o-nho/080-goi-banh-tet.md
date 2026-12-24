@@ -48,7 +48,7 @@ Khóe mắt cô vẫn thấy má. Má hắng giọng một cái. Má liếc qua 
 
 Con dao rọc lá của dì Sáu dừng lại giữa chừng tàu lá. Dì ngó cô, ngó nhánh mai, rồi cũng ngó ra phía cổng. Một hồi, hai cái vai dì hạ xuống một chút. Dì đặt con dao xuống chiếu, đưa tay cầm lấy nhánh mai, xoay xoay ngó mấy cái nụ.
 
-@sau "Ờ... Nụ tốt dữ ha." Giọng dì bớt cái lạnh hôm qua, chưa ấm hẳn, mà cũng không còn đứng xa. "Cảm ơn con. Thôi, ra sau rửa tay rửa chân đi, rồi vô đây gói bánh với mấy dì."
+@sau "Ờ... Nụ tốt dữ ha." Giọng dì vẫn hiền, mà chậm lại nửa nhịp, như đang nghĩ chuyện gì khác. "Cảm ơn con. Thôi, ra sau rửa tay rửa chân đi, rồi vô đây gói bánh với mấy dì."
 
 @mai "Dạ."
 
@@ -66,7 +66,7 @@ Cô chưa kịp đi ra sau thì người đàn bà áo hồng ngẩng lên khỏ
 
 @hoa "Tư Ú, coi chừng cái chảo kìa."
 
-"Chảo thì chảo!" Cô Tư Ú cười hô hố, cái bụng rung rung theo tiếng cười. "Nè nè, mấy bà nghe tui nè. Hồi sáng tui ra chợ huyện mua con gà, tui gặp con nhỏ này đi với thằng Tùng. Trời ơi, hai đứa đi dính chùm, vai kề vai, cười nói hí ha hí hửng. Tui đứng đằng xa tui ngó, tui nói chết cha, thằng Tùng nhà bà Sáu có bồ mới rồi! Tui còn tính bữa nay qua đây ghẹo bà Sáu một trận cho quê chơi!"
+"Chảo thì chảo!" Cô Tư Ú cười hô hố, cái bụng rung rung theo tiếng cười. "Nè nè, mấy bà nghe tui nè. Hôm trước tui ra chợ huyện mua con gà, tui gặp con nhỏ này đi với thằng Tùng. Trời ơi, hai đứa đi dính chùm, vai kề vai, cười nói hí ha hí hửng. Tui đứng đằng xa tui ngó, tui nói chết cha, thằng Tùng nhà bà Sáu có bồ mới rồi! Tui còn tính bữa nay qua đây ghẹo bà Sáu một trận cho quê chơi!"
 
 Rồi cô Tư Ú cười, cười một mình.
 
@@ -94,7 +94,7 @@ Dì Sáu vội xua tay, xua lia lịa, như xua mấy con ruồi bu thau thịt.
 
 Ổng dạ một tiếng lớn hơn cần thiết, dựng xe vô góc rào, móc xâu trầu gói giấy báo trên ghi đông, đi lại đặt xuống chiếu kế bên dì Sáu, không nói gì, rồi đi thẳng ra phía gốc dừa, chỗ đã có mấy cục gạch kê sẵn với một đống củi.
 
-Cô Tư Ú khều chảo mỡ, lại cười hô hố, kể chuyện con gà mua hồi sáng ông bán cân thiếu. Bà Năm trầu đưa bó lạt, chép miệng chửi theo ông bán gà. Tiếng cười tiếng nói lại râm ran khắp sân. Mà Mai đứng đó, ngó quanh một vòng, vẫn bắt được mấy cái ngó. Cô Tư chè nêm nhân mà đuôi mắt liếc lên cô. Bà Năm trầu chẻ lạt mà cái đầu nghiêng nghiêng về phía gốc dừa. Ngó cô, rồi ngó ổng, rồi cúi xuống, rồi lát sau lại ngó.
+Cô Tư Ú khều chảo mỡ, lại cười hô hố, kể chuyện con gà mua hôm trước ông bán cân thiếu. Bà Năm trầu đưa bó lạt, chép miệng chửi theo ông bán gà. Tiếng cười tiếng nói lại râm ran khắp sân. Mà Mai đứng đó, ngó quanh một vòng, vẫn bắt được mấy cái ngó. Cô Tư chè nêm nhân mà đuôi mắt liếc lên cô. Bà Năm trầu chẻ lạt mà cái đầu nghiêng nghiêng về phía gốc dừa. Ngó cô, rồi ngó ổng, rồi cúi xuống, rồi lát sau lại ngó.
 
 @mai *Quản trị khủng hoảng, học kỳ rồi mới thi xong. Bài số một: giải thích là thừa nhận. Im.*
 
