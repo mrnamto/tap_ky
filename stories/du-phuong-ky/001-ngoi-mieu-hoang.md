@@ -12,7 +12,7 @@ Anh chắp tay vái về phía bàn thờ, miệng lắp bắp: “Con xin trú 
 
 @du “Cứ tự nhiên.”
 
-Bó củi tuột khỏi nách anh. Giọng ấy trầm, không to, và không phát ra từ phía bàn thờ. Anh xoay người lại, chậm.
+Anh nín thở. Giọng ấy trầm, không to, và không phát ra từ phía bàn thờ. Anh xoay người lại, chậm.
 
 Ở góc khô nhất của miếu có một ngọn đèn dầu mù u, lửa nhỏ bằng hạt đậu. Sau ngọn đèn, một ông lão ngồi xếp bằng trước cái án gỗ thấp, áo bà ba nâu bạc phếch, vai vá hai miếng khác màu, tóc bạc búi gọn sau gáy. Lão đang viết, ngọn bút đi trên giấy từng nét, chậm và đều. Sấm lại nổ, ngọn đèn chao, bóng lão đổ dài lên vách rồi co về. Nét bút không lệch. Lão không ngẩng lên.
 
@@ -22,7 +22,7 @@ Trên cây đinh gần đó treo một cái lục lạc đồng bám phèn xanh.
 
 Anh không gọi tên hết được mấy món ấy. Chỉ biết ở xóm anh, nhà nào có người chết bất đắc kỳ tử thì thầy cúng mới đem những thứ này ra. Lông tay anh dựng lên. Anh tự nhủ là tại ướt.
 
-Anh nhặt bó củi, kéo tới ngồi cách lão chừng một sải tay, vắt vạt áo cho ráo. Ngồi được một lúc thì cái im trong miếu làm anh khó chịu hơn cả tiếng sấm.
+Anh hạ bó củi xuống, kéo tới ngồi cách lão chừng một sải tay, vắt vạt áo cho ráo. Ngồi được một lúc thì cái im trong miếu làm anh khó chịu hơn cả tiếng sấm.
 
 “Mưa gió dữ vầy mà ông ngồi đây một mình, ông hổng sợ hả?”
 
@@ -54,25 +54,25 @@ Anh liếc xuống bìa. Chữ nho, nét mực đã ngả nâu. Hồi nhỏ anh 
 
 “Mấy chuyện này... có thiệt hết hông cụ?”
 
-Lão không đáp. Lão thở ra một hơi dài, dài tới mức ngọn đèn nghiêng đi, rồi bàn tay chai sần vuốt dọc gáy sổ, chậm.
+Lão thở ra một hơi dài, ngọn đèn nghiêng đi. Bàn tay chai sần vuốt dọc gáy sổ.
 
-Anh chờ. Lão không nói gì thêm, cũng không mở sổ ra viết tiếp. Anh ngó ra cửa. Qua khe ván, mưa vẫn đổ như cũ, nước đã tràn lên tới bậc miếu, đêm nay chắc khỏi về. Một giọt dột rỏ vào cái tộ sành, tiếng tích nghe to tới mức anh giật mình.
+Anh chờ. Lão không nói gì thêm, cũng không mở sổ ra viết tiếp. Anh ngó ra cửa. Qua khe ván, mưa vẫn đổ như cũ, nước đã tràn lên tới bậc miếu, đêm nay chắc khỏi về. Một giọt dột rỏ vào cái tộ sành, tích một tiếng, anh giật mình.
 
 “Thì...” Anh gãi gáy, cười gượng. “Đằng nào trời cũng chưa tạnh. Cụ kể con nghe một chuyện cho qua cơn mưa. Thiệt hay hổng, coi như nghe chơi.”
 
-Lão nhìn anh, không đáp. Cái nhìn ấy không giận, cũng không trách, chỉ đặt lên mặt anh rồi ở yên đó, lâu tới mức cái lạnh từ thắt lưng anh bò dần lên sống lưng. Anh ngờ mình vừa lỡ miệng. Hai chữ ‘nghe chơi’ vẫn nằm giữa hai người, không cách nào rút lại. Anh đã định xin lỗi.
+Lão nhìn anh. Cái nhìn ấy không giận, cũng không trách, chỉ đặt lên mặt anh rồi ở yên đó, cho tới khi cái lạnh từ thắt lưng anh bò dần lên sống lưng. Anh ngờ mình vừa lỡ miệng. Hai chữ ‘nghe chơi’ vẫn nằm giữa hai người, không cách nào rút lại. Anh đã định xin lỗi.
 
 Sấm.
 
 Lão với tay vào tay nải, lục một lúc, lôi ra một cái nón lá. Cũ lắm, vành mục, lá ngả màu khói bếp, quai đứt một bên buộc tạm bằng sợi lạt tre. Lão đặt cái nón lên án, ngay chỗ cuốn sổ vừa gập, xoay miệng nón về phía anh.
 
-@du “Chuyện xảy ra khi ta đi ngang một xóm nọ...”
+@du “Chuyện xảy ra khi ta đi ngang một xóm nọ. Khúc đầu ta không có mặt, ta chép theo lời người trong cuộc...”
 
 ---
 
-Đêm ấy rằm. Trăng tròn vành vạnh, không một gợn mây, sáng tới mức con đường ven sông hiện rõ từng vệt bánh xe bò khô cứng, từng nấm cỏ gà. Một bên đường là bãi lau lách, một bên là sông. Ếch nhái im hết, chỉ còn tiếng nước liếm vào chân bờ.
+Đêm ấy rằm. Trăng tròn vành vạnh, không một gợn mây, con đường ven sông hiện rõ từng vệt bánh xe bò khô cứng, từng nấm cỏ gà. Một bên đường là bãi lau lách, một bên là sông. Ếch nhái im hết, chỉ còn tiếng nước liếm vào chân bờ.
 
-Mộc gánh hai thúng lúa đi trên bờ sông. Lúa năm ấy chín rộ, cả nhà gặt từ sáng tới tối chưa hết, hắn gánh nốt chuyến chót cho kịp trước sương. Đòn gánh oằn trên vai, kẽo kẹt theo từng bước. Hắn mỏi tới mức trong đầu chỉ còn bộ ván ngoài hiên nhà.
+Mộc gánh hai thúng lúa đi trên bờ sông. Lúa năm ấy chín rộ, cả nhà gặt từ sáng, gánh về tới tối còn sót hai thúng, hắn biểu mấy người kia về trước. Trong người có hai chén rượu hồi chiều, hắn ngả lưng bên đống lúa một chút, mở mắt ra thì trăng đã gần đỉnh đầu. Đòn gánh oằn trên vai, kẽo kẹt theo bước chân. Hắn chỉ còn nghĩ tới bộ ván ngoài hiên nhà.
 
 Được một quãng thì có tiếng khác chen vào tiếng đòn gánh.
 
@@ -90,15 +90,15 @@ Cách chừng mười bước, một cái bóng đen thấp hơn người, lưng
 
 Chó.
 
-Một con chó đứng như người. Gió sông thổi lên, lật ngược vành nón. Dưới vành nón là hai con mắt đỏ, đỏ như hai cục than hồng còn vùi trong tro bếp.
+Gió sông thổi lên, lật ngược vành nón. Dưới vành nón là hai con mắt đỏ.
 
 Đòn gánh tuột khỏi vai Mộc. Hai thúng lúa lăn xuống, lúa tràn ra mặt đường. Miệng hắn há ra mà không ra tiếng, hai đầu gối mềm nhũn.
 
 Con chó há mõm. Giọng nó khàn đặc, ra hơi nhiều hơn ra chữ: “Theo... mau...”
 
-Hai con mắt ấy nhìn hắn, và trong đầu Mộc có cái gì lụi xuống, như bếp bị người ta vùi tro lên. Hai tay hắn buông thõng. Mắt hắn ráo, không chớp nữa.
+Hai con mắt ấy nhìn hắn, và trong đầu Mộc có cái gì lụi xuống, như bếp bị người ta vùi tro lên. Hai cánh tay nặng trịch, không nhấc lên được nữa. Mắt cay xè mà hắn không khép lại được.
 
-Con chó quay lưng, chống gậy đi về phía bến đò, lạch cạch, lạch cạch, và Mộc đi theo, chân giẫm lên chính số lúa mình vừa đổ. Bến đò nằm im dưới trăng, chiếc đò ngang buộc ở cọc tre lắc theo con nước. Con chó dừng ở bậc đất trên cùng, đứng yên, chỉ có đầu gậy còn gõ xuống đất. Mộc đi ngang qua nó, sát tới mức hơi thở hôi mùi sình thối phả vào má, mà mắt hắn vẫn không chớp.
+Con chó quay lưng, chống gậy đi về phía bến đò, lạch cạch, lạch cạch, và Mộc đi theo, chân giẫm lên chính số lúa mình vừa đổ. Bến đò nằm im dưới trăng, chiếc đò ngang buộc ở cọc tre lắc theo con nước. Con chó dừng ở bậc đất trên cùng, đứng yên, chỉ có đầu gậy còn gõ xuống đất. Mộc đi ngang qua nó, sát rạt, hơi thở hôi mùi sình thối phả vào má, mà hắn không quay mặt đi được.
 
 Hắn lội xuống sông. Nước ngập mắt cá, lạnh buốt, hắn vẫn đi. Ở một góc rất nhỏ trong đầu, dưới lớp tro, còn một đốm gì chưa tắt, và nó gào lên: quay lại, quay lại. Hắn bảo chân dừng. Chân vẫn bước, lún xuống sình rồi tự rút lên, lún xuống, rút lên.
 
@@ -110,7 +110,7 @@ Cốc.
 
 Tiếng mõ khô khốc từ trên bờ vọng xuống. Cốc. Cốc. Ba tiếng, canh ba, lão Tỵ đi tuần.
 
-Con chó giật nảy. Nó thụp xuống, kẹp cây gậy vào nách, hai chân trước chạm đất, rồi lao vào bãi lau lách bằng cả bốn chân. Lau lách xao động một hồi rồi lặng.
+Tiếng gậy sau lưng đứt ngang. Có tiếng chân chạy, dồn dập, nhẹ và mau hơn chân người, rồi tiếng lau lách rẽ ra, xa dần, lặng.
 
 Trong đầu Mộc, đốm lửa dưới tro bùng lên. Hắn thấy lạnh, thấy nước, thấy mình đứng giữa sông, nước ngang ngực, cái xoáy chỉ còn cách vài sải tay. Hắn há miệng định la, nước sình tràn vào họng. Hắn sặc, quẫy, chân hụt đất, dòng xoáy mút lấy cổ chân kéo xuống.
 
