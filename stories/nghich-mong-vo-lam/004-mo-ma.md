@@ -106,7 +106,7 @@ Nàng vẫn cười. Nhưng mắt nàng không nhìn xuống nước.
 
 Tiếng khoát nước ngừng lại.
 
-“Ra đây.”
+@lamyen “Ra đây.”
 
 Hai tiếng ấy đi qua nhanh quá, cậu không kịp bắt. Cậu chỉ nghe cái giọng, và sống lưng lạnh toát như có người vừa đổ nước suối vào cổ áo.
 
@@ -226,7 +226,7 @@ Cành lá gãy răng rắc, xa dần.
 
 Cô gái không đuổi ngay. Nàng đứng yên giữa dòng nước, hơi thở vẫn đều, nghiêng đầu lắng nghe tiếng chân. Khi tiếng ấy đã đi được một quãng, nàng mới tra đao vào vỏ, quay lại nhìn người đang nằm trên bãi cuội, nhìn vết máu trên vai cậu đang ngả sang màu sẫm.
 
-“Vướng chân,” nàng nói.
+@lamyen “Vướng chân,” nàng nói.
 
 Lý An mấp máy môi. Tai cậu ù đặc, không vớt được chữ nào. Cậu nhìn vào mắt nàng, tìm một chút gì đó, và không tìm thấy.
 
