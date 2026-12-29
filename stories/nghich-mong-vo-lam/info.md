@@ -15,6 +15,7 @@ char.hung: "#c2410c"
 char.trong: "#7f1d1d"
 char.lan: "#7e3fbf"
 char.hnn: "#166534"
+char.lamyen: "#be185d"
 cover: bia.jpg
 arc.0: Sài Gòn | 1-3
 arc.1: Ba Lăng | 4-13
