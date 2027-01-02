@@ -19,5 +19,5 @@ char.lamyen: "#be185d"
 cover: bia.jpg
 arc.0: Sài Gòn | 1-3
 arc.1: Ba Lăng | 4-13
-arc.2: Hắc Mộc Cốc | 14-
+arc.2: Hắc Mộc Cốc | 14-27
 ---
