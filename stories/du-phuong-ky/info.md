@@ -14,4 +14,5 @@ char.du: "#7f1d1d"
 cover: bia.jpg
 arc.1: Xóm Vó | 1-6
 arc.2: Cây cầu | 7-14
+arc.3: Xóm Lò | 15-22
 ---
